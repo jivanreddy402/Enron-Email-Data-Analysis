@@ -1,0 +1,323 @@
+{
+  "total_records": 517401,
+  "parse_errors": 0,
+  "q1": {
+    "missing_to": 21847,
+    "missing_subject": 19187,
+    "missing_body": 0,
+    "any_missing": 40669,
+    "all_missing": 0,
+    "top_incomplete_users": [
+      {
+        "user": "Custodian_003",
+        "total_records": 25351,
+        "missing_to": 1455,
+        "missing_subject": 830,
+        "missing_body": 0,
+        "incomplete_records": 2255,
+        "incomplete_pct": 8.9
+      },
+      {
+        "user": "Custodian_014",
+        "total_records": 8009,
+        "missing_to": 249,
+        "missing_subject": 1914,
+        "missing_body": 0,
+        "incomplete_records": 2143,
+        "incomplete_pct": 26.76
+      },
+      {
+        "user": "Custodian_002",
+        "total_records": 28234,
+        "missing_to": 771,
+        "missing_subject": 1195,
+        "missing_body": 0,
+        "incomplete_records": 1945,
+        "incomplete_pct": 6.89
+      },
+      {
+        "user": "Custodian_001",
+        "total_records": 28465,
+        "missing_to": 664,
+        "missing_subject": 935,
+        "missing_body": 0,
+        "incomplete_records": 1588,
+        "incomplete_pct": 5.58
+      },
+      {
+        "user": "Custodian_038",
+        "total_records": 3415,
+        "missing_to": 1182,
+        "missing_subject": 46,
+        "missing_body": 0,
+        "incomplete_records": 1191,
+        "incomplete_pct": 34.88
+      },
+      {
+        "user": "Custodian_030",
+        "total_records": 4685,
+        "missing_to": 268,
+        "missing_subject": 892,
+        "missing_body": 0,
+        "incomplete_records": 1158,
+        "incomplete_pct": 24.72
+      },
+      {
+        "user": "Custodian_027",
+        "total_records": 4898,
+        "missing_to": 136,
+        "missing_subject": 1002,
+        "missing_body": 0,
+        "incomplete_records": 1132,
+        "incomplete_pct": 23.11
+      },
+      {
+        "user": "Custodian_046",
+        "total_records": 3034,
+        "missing_to": 63,
+        "missing_subject": 860,
+        "missing_body": 0,
+        "incomplete_records": 920,
+        "incomplete_pct": 30.32
+      },
+      {
+        "user": "Custodian_042",
+        "total_records": 3272,
+        "missing_to": 893,
+        "missing_subject": 28,
+        "missing_body": 0,
+        "incomplete_records": 917,
+        "incomplete_pct": 28.03
+      },
+      {
+        "user": "Custodian_021",
+        "total_records": 5920,
+        "missing_to": 87,
+        "missing_subject": 749,
+        "missing_body": 0,
+        "incomplete_records": 835,
+        "incomplete_pct": 14.1
+      }
+    ]
+  },
+  "q2": {
+    "in_1999_2002": 516182,
+    "total_outliers": 1219,
+    "unparseable_dates": 4,
+    "before_1999": 1138,
+    "after_2002": 77,
+    "year_distribution": [
+      {
+        "year_label": "1979",
+        "email_count": 522,
+        "in_1999_2002": false
+      },
+      {
+        "year_label": "1986",
+        "email_count": 2,
+        "in_1999_2002": false
+      },
+      {
+        "year_label": "1997",
+        "email_count": 437,
+        "in_1999_2002": false
+      },
+      {
+        "year_label": "1998",
+        "email_count": 177,
+        "in_1999_2002": false
+      },
+      {
+        "year_label": "1999",
+        "email_count": 11144,
+        "in_1999_2002": true
+      },
+      {
+        "year_label": "2000",
+        "email_count": 196101,
+        "in_1999_2002": true
+      },
+      {
+        "year_label": "2001",
+        "email_count": 273017,
+        "in_1999_2002": true
+      },
+      {
+        "year_label": "2002",
+        "email_count": 35920,
+        "in_1999_2002": true
+      },
+      {
+        "year_label": "2004",
+        "email_count": 70,
+        "in_1999_2002": false
+      },
+      {
+        "year_label": "2005",
+        "email_count": 1,
+        "in_1999_2002": false
+      },
+      {
+        "year_label": "2007",
+        "email_count": 1,
+        "in_1999_2002": false
+      },
+      {
+        "year_label": "2012",
+        "email_count": 2,
+        "in_1999_2002": false
+      },
+      {
+        "year_label": "2020",
+        "email_count": 2,
+        "in_1999_2002": false
+      },
+      {
+        "year_label": "2024",
+        "email_count": 1,
+        "in_1999_2002": false
+      },
+      {
+        "year_label": "Unparseable/Invalid",
+        "email_count": 4,
+        "in_1999_2002": false
+      }
+    ]
+  },
+  "q3": {
+    "original_records": 517401,
+    "unique_messages": 255493,
+    "duplicate_count": 261908,
+    "pct_reduction": 50.62,
+    "within_user_duplicates": 228228,
+    "cross_user_duplicates": 33680,
+    "strict_unique_messages": 255493,
+    "strict_pct_reduction": 50.62,
+    "top_multiplicity": {
+      "1": 124659,
+      "2": 62334,
+      "3": 39119,
+      "4": 20691,
+      "5": 3021,
+      "6": 2686,
+      "7": 734,
+      "8": 522,
+      "9": 653,
+      "10": 157
+    }
+  },
+  "q4": {
+    "unique_from_emails": 20324,
+    "unique_x_from_names": 20668,
+    "persons_with_multiple_emails": 1328,
+    "emails_with_multiple_xfrom_names": 1954,
+    "missing_x_from_in_dedup": 823,
+    "top_person_mappings": [
+      {
+        "person_name": "Person_001",
+        "primary_email": "Enron_Acct_001",
+        "email_variants": "Enron_Acct_001",
+        "num_email_addresses": 1,
+        "total_sent": 5521
+      },
+      {
+        "person_name": "Person_002",
+        "primary_email": "Enron_Acct_006",
+        "email_variants": "Enron_Acct_006; Enron_Acct_033; Enron_Acct_034; Enron_Acct_035",
+        "num_email_addresses": 4,
+        "total_sent": 5417
+      },
+      {
+        "person_name": "Person_003",
+        "primary_email": "Enron_Acct_002",
+        "email_variants": "Enron_Acct_002",
+        "num_email_addresses": 1,
+        "total_sent": 4887
+      },
+      {
+        "person_name": "Person_004",
+        "primary_email": "Enron_Acct_004",
+        "email_variants": "Enron_Acct_004",
+        "num_email_addresses": 1,
+        "total_sent": 4448
+      },
+      {
+        "person_name": "Person_005",
+        "primary_email": "Enron_Acct_005",
+        "email_variants": "Enron_Acct_005",
+        "num_email_addresses": 1,
+        "total_sent": 4170
+      },
+      {
+        "person_name": "Person_006",
+        "primary_email": "Enron_Acct_007",
+        "email_variants": "Enron_Acct_007; External_Acct_001",
+        "num_email_addresses": 2,
+        "total_sent": 3644
+      },
+      {
+        "person_name": "Person_007",
+        "primary_email": "Enron_Acct_003",
+        "email_variants": "Enron_Acct_003",
+        "num_email_addresses": 1,
+        "total_sent": 2942
+      },
+      {
+        "person_name": "Person_008",
+        "primary_email": "Enron_Acct_008",
+        "email_variants": "Enron_Acct_008",
+        "num_email_addresses": 1,
+        "total_sent": 2781
+      },
+      {
+        "person_name": "Person_009",
+        "primary_email": "Enron_Acct_009",
+        "email_variants": "Enron_Acct_009",
+        "num_email_addresses": 1,
+        "total_sent": 2447
+      },
+      {
+        "person_name": "Person_010",
+        "primary_email": "Enron_Acct_010",
+        "email_variants": "Enron_Acct_010; External_Acct_002",
+        "num_email_addresses": 2,
+        "total_sent": 2235
+      },
+      {
+        "person_name": "Person_011",
+        "primary_email": "Enron_Acct_012",
+        "email_variants": "Enron_Acct_012",
+        "num_email_addresses": 1,
+        "total_sent": 1693
+      },
+      {
+        "person_name": "Person_012",
+        "primary_email": "Enron_Acct_013",
+        "email_variants": "Enron_Acct_013",
+        "num_email_addresses": 1,
+        "total_sent": 1653
+      },
+      {
+        "person_name": "Person_013",
+        "primary_email": "Enron_Acct_014",
+        "email_variants": "Enron_Acct_014; Enron_Acct_036",
+        "num_email_addresses": 2,
+        "total_sent": 1568
+      },
+      {
+        "person_name": "Person_014",
+        "primary_email": "Enron_Acct_015",
+        "email_variants": "Enron_Acct_015; Enron_Acct_037",
+        "num_email_addresses": 2,
+        "total_sent": 1555
+      },
+      {
+        "person_name": "Person_015",
+        "primary_email": "Enron_Acct_003",
+        "email_variants": "Enron_Acct_003",
+        "num_email_addresses": 1,
+        "total_sent": 1550
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+# Raw, cleaned, and deduplicated datasets (privacy & size protection)
+data/
+*.csv.gz
+*.parquet
+*.pst
+emails.csv
+cleaned_emails.csv
+deduplicated_emails.csv
+
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter temporary files & checkpoints
+.ipynb_checkpoints/
+.tmp_jupyter/
+
+# Credentials, secrets, and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.token
+
+# OS & editor temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+*.tmp
+~$*
+
+# Keep verified GitHub-safe outputs
+!output/
+!output/charts/
+!output/charts/*.png
+!output/tables/
+!output/tables/*.csv
+!output/results/
+!output/results/*.json
+!notebooks/Enron_Email_EDA.ipynb
+!reports/Enron_Email_EDA_Final_Report.pdf

@@ -1,0 +1,13 @@
+top_folder,total_rows,duplicate_rows,dup_pct
+all_documents,128103,38092,29.74
+discussion_threads,58609,58418,99.67
+sent,57653,57643,99.98
+deleted_items,51356,10872,21.17
+inbox,44859,11376,25.36
+sent_items,37921,2489,6.56
+notes_inbox,36665,36565,99.73
+_sent_mail,30109,164,0.54
+calendar,6133,4535,73.94
+archiving,4477,4464,99.71
+_americas,4021,515,12.81
+personal,2577,1561,60.57

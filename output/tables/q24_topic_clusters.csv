@@ -1,0 +1,7 @@
+cluster_id,size,top_terms,dominant_folder
+0,18446,"['meeting', 'attached', 'agreement', 'mark', 'deal', 'john', 'jeff', 'questions', 'report', 'mike']",all_documents
+1,540,"['perlingiere', 'debra', 'america', 'street', 'smith', 'north', 'texas', 'fax', 'dperlin', 'houston']",all_documents
+2,10458,"['vince', 'new', 'email', 'like', 'mail', 'click', 'good', 'free', 'going', 'week']",all_documents
+3,433,"['hourahead', 'hour', 'schedules', 'start', 'final', 'variances', 'detected', 'westdesk', 'txt', 'parsing']",deleted_items
+4,3926,"['gas', 'power', 'energy', 'california', 'company', 'market', 'new', 'price', 'prices', 'natural']",all_documents
+5,1197,"['intended', 'mail', 'recipient', 'request', 'confidential', 'use', 'sender', 'privileged', 'prohibited', 'delete']",all_documents

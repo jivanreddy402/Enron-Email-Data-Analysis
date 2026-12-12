@@ -1,0 +1,1965 @@
+{
+  "dedup_total": 255493,
+  "valid_1999_2002": 254920,
+  "q5": {
+    "oct_dec_2001_monthly": [
+      {
+        "year_month": "2001-09",
+        "count": 9019
+      },
+      {
+        "year_month": "2001-10",
+        "count": 28095
+      },
+      {
+        "year_month": "2001-11",
+        "count": 22390
+      },
+      {
+        "year_month": "2001-12",
+        "count": 9694
+      },
+      {
+        "year_month": "2002-01",
+        "count": 17204
+      }
+    ],
+    "dec2_window": [
+      {
+        "date_str": "2001-11-25",
+        "count": 292
+      },
+      {
+        "date_str": "2001-11-26",
+        "count": 2015
+      },
+      {
+        "date_str": "2001-11-27",
+        "count": 1947
+      },
+      {
+        "date_str": "2001-11-28",
+        "count": 505
+      },
+      {
+        "date_str": "2001-11-29",
+        "count": 508
+      },
+      {
+        "date_str": "2001-11-30",
+        "count": 463
+      },
+      {
+        "date_str": "2001-12-01",
+        "count": 53
+      },
+      {
+        "date_str": "2001-12-02",
+        "count": 83
+      },
+      {
+        "date_str": "2001-12-03",
+        "count": 421
+      },
+      {
+        "date_str": "2001-12-04",
+        "count": 425
+      },
+      {
+        "date_str": "2001-12-05",
+        "count": 351
+      },
+      {
+        "date_str": "2001-12-06",
+        "count": 366
+      },
+      {
+        "date_str": "2001-12-07",
+        "count": 304
+      },
+      {
+        "date_str": "2001-12-08",
+        "count": 34
+      },
+      {
+        "date_str": "2001-12-09",
+        "count": 73
+      }
+    ],
+    "peak_month": {
+      "year_month": "2001-10",
+      "count": 28095
+    }
+  },
+  "q6": {
+    "pre_bankruptcy_total": 215952,
+    "after_8pm_hq_count": 7905,
+    "after_8pm_hq_pct": 3.66,
+    "after_8pm_header_pct": 3.38,
+    "after_8pm_or_before_6am_count": 52491,
+    "after_8pm_or_before_6am_pct": 24.31,
+    "weekend_count": 7422,
+    "weekend_pct": 3.44,
+    "post_bankruptcy_total": 38968,
+    "post_after_8pm_pct": 6.1,
+    "post_weekend_pct": 6.54
+  },
+  "q7": {
+    "top5_senders": [
+      "Enron_Acct_001",
+      "Enron_Acct_002",
+      "Enron_Acct_003",
+      "Enron_Acct_004",
+      "Enron_Acct_005"
+    ]
+  },
+  "q8": {
+    "peak_date": "2001-11-19",
+    "peak_count": 2016,
+    "top_subjects": [
+      {
+        "subject": "RE:",
+        "count": 257
+      },
+      {
+        "subject": "(No Subject)",
+        "count": 74
+      },
+      {
+        "subject": "Enron In Action 11.19.01",
+        "count": 19
+      },
+      {
+        "subject": "Williams Energy News Live -- today's video newscast",
+        "count": 10
+      },
+      {
+        "subject": "Commissioner.COM E-Reports for Big E '01 11/19/01",
+        "count": 9
+      },
+      {
+        "subject": "Synchronization Log:",
+        "count": 9
+      },
+      {
+        "subject": "RE: NorthWestern Call Option",
+        "count": 9
+      },
+      {
+        "subject": "RE: How good is Temptation Island 2",
+        "count": 9
+      },
+      {
+        "subject": "Downtown Club Events",
+        "count": 8
+      },
+      {
+        "subject": "RE: GEA Rainey",
+        "count": 8
+      }
+    ]
+  },
+  "q9": {
+    "top20_senders": [
+      {
+        "email": "Enron_Acct_001",
+        "sent_count": 5530
+      },
+      {
+        "email": "Enron_Acct_002",
+        "sent_count": 4887
+      },
+      {
+        "email": "Enron_Acct_003",
+        "sent_count": 4495
+      },
+      {
+        "email": "Enron_Acct_004",
+        "sent_count": 4449
+      },
+      {
+        "email": "Enron_Acct_005",
+        "sent_count": 4171
+      },
+      {
+        "email": "Enron_Acct_006",
+        "sent_count": 3975
+      },
+      {
+        "email": "Enron_Acct_007",
+        "sent_count": 3638
+      },
+      {
+        "email": "Enron_Acct_008",
+        "sent_count": 2781
+      },
+      {
+        "email": "Enron_Acct_009",
+        "sent_count": 2447
+      },
+      {
+        "email": "Enron_Acct_010",
+        "sent_count": 2231
+      },
+      {
+        "email": "Enron_Acct_011",
+        "sent_count": 1973
+      },
+      {
+        "email": "Enron_Acct_012",
+        "sent_count": 1693
+      },
+      {
+        "email": "Enron_Acct_013",
+        "sent_count": 1654
+      },
+      {
+        "email": "Enron_Acct_014",
+        "sent_count": 1567
+      },
+      {
+        "email": "Enron_Acct_015",
+        "sent_count": 1554
+      },
+      {
+        "email": "Enron_Acct_016",
+        "sent_count": 1525
+      },
+      {
+        "email": "Enron_Acct_017",
+        "sent_count": 1497
+      },
+      {
+        "email": "Enron_Acct_018",
+        "sent_count": 1477
+      },
+      {
+        "email": "Enron_Acct_019",
+        "sent_count": 1474
+      },
+      {
+        "email": "Enron_Acct_020",
+        "sent_count": 1459
+      }
+    ],
+    "top20_receivers": [
+      {
+        "email": "Enron_Acct_003",
+        "received_count": 13433
+      },
+      {
+        "email": "Enron_Acct_021",
+        "received_count": 9815
+      },
+      {
+        "email": "Enron_Acct_022",
+        "received_count": 9349
+      },
+      {
+        "email": "Enron_Acct_023",
+        "received_count": 9336
+      },
+      {
+        "email": "Enron_Acct_001",
+        "received_count": 8784
+      },
+      {
+        "email": "Enron_Acct_024",
+        "received_count": 8744
+      },
+      {
+        "email": "Enron_Acct_025",
+        "received_count": 8688
+      },
+      {
+        "email": "Enron_Acct_026",
+        "received_count": 7815
+      },
+      {
+        "email": "Enron_Acct_004",
+        "received_count": 7636
+      },
+      {
+        "email": "Enron_Acct_005",
+        "received_count": 7601
+      },
+      {
+        "email": "Enron_Acct_006",
+        "received_count": 6266
+      },
+      {
+        "email": "Enron_Acct_011",
+        "received_count": 6054
+      },
+      {
+        "email": "Enron_Acct_027",
+        "received_count": 5992
+      },
+      {
+        "email": "Enron_Acct_028",
+        "received_count": 5951
+      },
+      {
+        "email": "Enron_Acct_029",
+        "received_count": 5893
+      },
+      {
+        "email": "Enron_Acct_030",
+        "received_count": 5769
+      },
+      {
+        "email": "Enron_Acct_031",
+        "received_count": 4882
+      },
+      {
+        "email": "Enron_Acct_010",
+        "received_count": 4647
+      },
+      {
+        "email": "Enron_Acct_014",
+        "received_count": 4378
+      },
+      {
+        "email": "Enron_Acct_032",
+        "received_count": 4334
+      }
+    ],
+    "overlap_count": 8,
+    "overlap_emails": [
+      "Enron_Acct_010",
+      "Enron_Acct_001",
+      "Enron_Acct_011",
+      "Enron_Acct_003",
+      "Enron_Acct_014",
+      "Enron_Acct_004",
+      "Enron_Acct_005",
+      "Enron_Acct_006"
+    ]
+  },
+  "q10": {
+    "unique_senders": 20324,
+    "top_1pct_sender_count": 204,
+    "top_1pct_emails": 132408,
+    "total_emails_with_sender": 255492,
+    "top_1pct_share_pct": 51.82
+  },
+  "q11": {
+    "total_nodes": 67762,
+    "total_directed_edges": 274395,
+    "core_enron_nodes": 11170,
+    "core_enron_edges": 78456,
+    "top10_degree": [
+      {
+        "email": "Enron_Acct_001",
+        "degree_centrality": 0.028777615442511176,
+        "in_degree": 714,
+        "out_degree": 1236
+      },
+      {
+        "email": "Enron_Acct_005",
+        "degree_centrality": 0.023346762887206503,
+        "in_degree": 701,
+        "out_degree": 881
+      },
+      {
+        "email": "Enron_Acct_004",
+        "degree_centrality": 0.021915260990835437,
+        "in_degree": 730,
+        "out_degree": 755
+      },
+      {
+        "email": "Enron_Acct_019",
+        "degree_centrality": 0.020528032348991306,
+        "in_degree": 39,
+        "out_degree": 1352
+      },
+      {
+        "email": "Enron_Acct_014",
+        "degree_centrality": 0.020454243591446406,
+        "in_degree": 641,
+        "out_degree": 745
+      },
+      {
+        "email": "Enron_Acct_027",
+        "degree_centrality": 0.020218119567302725,
+        "in_degree": 724,
+        "out_degree": 646
+      },
+      {
+        "email": "Enron_Acct_038",
+        "degree_centrality": 0.01970159826448842,
+        "in_degree": 1335,
+        "out_degree": 0
+      },
+      {
+        "email": "Enron_Acct_006",
+        "degree_centrality": 0.01943595873732678,
+        "in_degree": 462,
+        "out_degree": 855
+      },
+      {
+        "email": "Enron_Acct_011",
+        "degree_centrality": 0.01781260607133897,
+        "in_degree": 599,
+        "out_degree": 608
+      },
+      {
+        "email": "Enron_Acct_010",
+        "degree_centrality": 0.016941898732309144,
+        "in_degree": 559,
+        "out_degree": 589
+      }
+    ],
+    "top10_betweenness": [
+      {
+        "email": "Enron_Acct_019",
+        "betweenness_centrality": 0.18576787052818677
+      },
+      {
+        "email": "Enron_Acct_014",
+        "betweenness_centrality": 0.03808076974638575
+      },
+      {
+        "email": "Enron_Acct_006",
+        "betweenness_centrality": 0.03446393436175083
+      },
+      {
+        "email": "Enron_Acct_027",
+        "betweenness_centrality": 0.03420966952193424
+      },
+      {
+        "email": "Enron_Acct_039",
+        "betweenness_centrality": 0.03182700350299663
+      },
+      {
+        "email": "Enron_Acct_005",
+        "betweenness_centrality": 0.030141147561029622
+      },
+      {
+        "email": "Enron_Acct_040",
+        "betweenness_centrality": 0.027405968956059134
+      },
+      {
+        "email": "Enron_Acct_041",
+        "betweenness_centrality": 0.025247381689106337
+      },
+      {
+        "email": "Enron_Acct_042",
+        "betweenness_centrality": 0.02494047816056745
+      },
+      {
+        "email": "Enron_Acct_001",
+        "betweenness_centrality": 0.0248220955634625
+      }
+    ],
+    "top10_pagerank": [
+      {
+        "email": "Enron_Acct_038",
+        "pagerank": 0.010222384423972603
+      },
+      {
+        "email": "Enron_Acct_043",
+        "pagerank": 0.004112795723847731
+      },
+      {
+        "email": "Enron_Acct_044",
+        "pagerank": 0.0035574255614316576
+      },
+      {
+        "email": "Enron_Acct_004",
+        "pagerank": 0.003498170675681938
+      },
+      {
+        "email": "Enron_Acct_005",
+        "pagerank": 0.0033379877724244644
+      },
+      {
+        "email": "Enron_Acct_027",
+        "pagerank": 0.0031506579416286135
+      },
+      {
+        "email": "Enron_Acct_001",
+        "pagerank": 0.0026795378572682725
+      },
+      {
+        "email": "Enron_Acct_010",
+        "pagerank": 0.0025809991971368395
+      },
+      {
+        "email": "Enron_Acct_011",
+        "pagerank": 0.002344287298103949
+      },
+      {
+        "email": "Enron_Acct_014",
+        "pagerank": 0.0022364715282695373
+      }
+    ]
+  },
+  "q12": {
+    "total_two_way_pairs": 28242,
+    "top20_pairs": [
+      {
+        "person_a": "Enron_Acct_003",
+        "person_b": "Enron_Acct_023",
+        "a_to_b": 4425,
+        "b_to_a": 2,
+        "total_two_way": 4427,
+        "min_directional": 2
+      },
+      {
+        "person_a": "Enron_Acct_024",
+        "person_b": "Enron_Acct_003",
+        "a_to_b": 1,
+        "b_to_a": 3444,
+        "total_two_way": 3445,
+        "min_directional": 1
+      },
+      {
+        "person_a": "Enron_Acct_001",
+        "person_b": "Enron_Acct_045",
+        "a_to_b": 1053,
+        "b_to_a": 506,
+        "total_two_way": 1559,
+        "min_directional": 506
+      },
+      {
+        "person_a": "Enron_Acct_046",
+        "person_b": "Enron_Acct_003",
+        "a_to_b": 2,
+        "b_to_a": 1310,
+        "total_two_way": 1312,
+        "min_directional": 2
+      },
+      {
+        "person_a": "Enron_Acct_006",
+        "person_b": "External_Acct_003",
+        "a_to_b": 1305,
+        "b_to_a": 7,
+        "total_two_way": 1312,
+        "min_directional": 7
+      },
+      {
+        "person_a": "Enron_Acct_031",
+        "person_b": "Enron_Acct_001",
+        "a_to_b": 265,
+        "b_to_a": 923,
+        "total_two_way": 1188,
+        "min_directional": 265
+      },
+      {
+        "person_a": "Enron_Acct_001",
+        "person_b": "Enron_Acct_047",
+        "a_to_b": 1017,
+        "b_to_a": 113,
+        "total_two_way": 1130,
+        "min_directional": 113
+      },
+      {
+        "person_a": "Enron_Acct_001",
+        "person_b": "Enron_Acct_026",
+        "a_to_b": 998,
+        "b_to_a": 109,
+        "total_two_way": 1107,
+        "min_directional": 109
+      },
+      {
+        "person_a": "Enron_Acct_001",
+        "person_b": "Enron_Acct_048",
+        "a_to_b": 788,
+        "b_to_a": 209,
+        "total_two_way": 997,
+        "min_directional": 209
+      },
+      {
+        "person_a": "Enron_Acct_049",
+        "person_b": "Enron_Acct_050",
+        "a_to_b": 494,
+        "b_to_a": 452,
+        "total_two_way": 946,
+        "min_directional": 452
+      },
+      {
+        "person_a": "Enron_Acct_039",
+        "person_b": "Enron_Acct_006",
+        "a_to_b": 289,
+        "b_to_a": 604,
+        "total_two_way": 893,
+        "min_directional": 289
+      },
+      {
+        "person_a": "Enron_Acct_051",
+        "person_b": "Enron_Acct_005",
+        "a_to_b": 313,
+        "b_to_a": 427,
+        "total_two_way": 740,
+        "min_directional": 313
+      },
+      {
+        "person_a": "Enron_Acct_052",
+        "person_b": "Enron_Acct_001",
+        "a_to_b": 61,
+        "b_to_a": 617,
+        "total_two_way": 678,
+        "min_directional": 61
+      },
+      {
+        "person_a": "Enron_Acct_053",
+        "person_b": "Enron_Acct_001",
+        "a_to_b": 236,
+        "b_to_a": 430,
+        "total_two_way": 666,
+        "min_directional": 236
+      },
+      {
+        "person_a": "Enron_Acct_011",
+        "person_b": "Enron_Acct_005",
+        "a_to_b": 174,
+        "b_to_a": 490,
+        "total_two_way": 664,
+        "min_directional": 174
+      },
+      {
+        "person_a": "Enron_Acct_054",
+        "person_b": "Enron_Acct_002",
+        "a_to_b": 198,
+        "b_to_a": 427,
+        "total_two_way": 625,
+        "min_directional": 198
+      },
+      {
+        "person_a": "Enron_Acct_001",
+        "person_b": "Enron_Acct_055",
+        "a_to_b": 597,
+        "b_to_a": 23,
+        "total_two_way": 620,
+        "min_directional": 23
+      },
+      {
+        "person_a": "Enron_Acct_016",
+        "person_b": "Enron_Acct_003",
+        "a_to_b": 1,
+        "b_to_a": 605,
+        "total_two_way": 606,
+        "min_directional": 1
+      },
+      {
+        "person_a": "Enron_Acct_002",
+        "person_b": "Enron_Acct_056",
+        "a_to_b": 489,
+        "b_to_a": 112,
+        "total_two_way": 601,
+        "min_directional": 112
+      },
+      {
+        "person_a": "Enron_Acct_033",
+        "person_b": "External_Acct_003",
+        "a_to_b": 519,
+        "b_to_a": 66,
+        "total_two_way": 585,
+        "min_directional": 66
+      }
+    ]
+  },
+  "q13": {
+    "num_communities": 36,
+    "modularity": 0.671,
+    "top_communities": [
+      {
+        "community_id": 6,
+        "size": 2279,
+        "top_members": [
+          "Enron_Acct_027",
+          "Enron_Acct_014",
+          "Enron_Acct_040",
+          "Enron_Acct_057",
+          "Enron_Acct_058"
+        ],
+        "top_subject_terms": [
+          "meeting",
+          "trading",
+          "update",
+          "natural",
+          "track",
+          "deal"
+        ]
+      },
+      {
+        "community_id": 22,
+        "size": 1820,
+        "top_members": [
+          "Enron_Acct_059",
+          "Enron_Acct_060",
+          "Enron_Acct_061",
+          "Enron_Acct_062",
+          "Enron_Acct_041"
+        ],
+        "top_subject_terms": [
+          "meeting",
+          "oneok",
+          "report",
+          "customer",
+          "northern",
+          "storage"
+        ]
+      },
+      {
+        "community_id": 5,
+        "size": 1184,
+        "top_members": [
+          "Enron_Acct_005",
+          "Enron_Acct_004",
+          "Enron_Acct_063",
+          "Enron_Acct_011",
+          "Enron_Acct_064"
+        ],
+        "top_subject_terms": [
+          "power",
+          "energy",
+          "agreement",
+          "credit",
+          "legal",
+          "trading"
+        ]
+      },
+      {
+        "community_id": 14,
+        "size": 1181,
+        "top_members": [
+          "Enron_Acct_007",
+          "Enron_Acct_065",
+          "Enron_Acct_012",
+          "Enron_Acct_066",
+          "Enron_Acct_067"
+        ],
+        "top_subject_terms": [
+          "game",
+          "notification",
+          "price",
+          "tonight",
+          "meeting",
+          "west"
+        ]
+      },
+      {
+        "community_id": 8,
+        "size": 1087,
+        "top_members": [
+          "Enron_Acct_001",
+          "Enron_Acct_068",
+          "Enron_Acct_045",
+          "Enron_Acct_026",
+          "Enron_Acct_031"
+        ],
+        "top_subject_terms": [
+          "california",
+          "call",
+          "mentions",
+          "meeting",
+          "conference",
+          "power"
+        ]
+      },
+      {
+        "community_id": 17,
+        "size": 1025,
+        "top_members": [
+          "Enron_Acct_019",
+          "Enron_Acct_006",
+          "Enron_Acct_039",
+          "Enron_Acct_033",
+          "Enron_Acct_069"
+        ],
+        "top_subject_terms": [
+          "conference",
+          "room",
+          "lynn",
+          "weekly",
+          "oncall",
+          "meeting"
+        ]
+      },
+      {
+        "community_id": 11,
+        "size": 568,
+        "top_members": [
+          "Enron_Acct_002",
+          "Enron_Acct_070",
+          "Enron_Acct_071",
+          "Enron_Acct_072",
+          "Enron_Acct_073"
+        ],
+        "top_subject_terms": [
+          "ercot",
+          "meeting",
+          "power",
+          "schedule",
+          "frontera",
+          "trading"
+        ]
+      },
+      {
+        "community_id": 10,
+        "size": 537,
+        "top_members": [
+          "Enron_Acct_074",
+          "Enron_Acct_075",
+          "Enron_Acct_076",
+          "Enron_Acct_077",
+          "Enron_Acct_078"
+        ],
+        "top_subject_terms": [
+          "agreement",
+          "meeting",
+          "labor",
+          "report",
+          "daily",
+          "action"
+        ]
+      }
+    ]
+  },
+  "q14": {
+    "selected_executive": "Enron_Acct_001",
+    "sent_before_oct2001": 4638,
+    "sent_after_oct2001": 886,
+    "unique_contacts_before": 1265,
+    "unique_contacts_after": 458,
+    "shared_contacts": 239,
+    "new_contacts_after": 219,
+    "dropped_contacts": 1026,
+    "jaccard_similarity": 0.1611,
+    "top_contacts_before": [
+      [
+        "Enron_Acct_045",
+        1336
+      ],
+      [
+        "Enron_Acct_031",
+        1144
+      ],
+      [
+        "Enron_Acct_047",
+        1004
+      ],
+      [
+        "Enron_Acct_026",
+        996
+      ],
+      [
+        "Enron_Acct_048",
+        941
+      ],
+      [
+        "Enron_Acct_052",
+        634
+      ],
+      [
+        "Enron_Acct_055",
+        619
+      ],
+      [
+        "Enron_Acct_079",
+        573
+      ],
+      [
+        "Enron_Acct_053",
+        559
+      ],
+      [
+        "Enron_Acct_080",
+        488
+      ]
+    ],
+    "top_contacts_after": [
+      [
+        "Enron_Acct_020",
+        205
+      ],
+      [
+        "Enron_Acct_045",
+        188
+      ],
+      [
+        "Enron_Acct_047",
+        115
+      ],
+      [
+        "Enron_Acct_026",
+        112
+      ],
+      [
+        "Enron_Acct_053",
+        83
+      ],
+      [
+        "Enron_Acct_081",
+        75
+      ],
+      [
+        "Enron_Acct_068",
+        71
+      ],
+      [
+        "External_Acct_004",
+        70
+      ],
+      [
+        "External_Acct_005",
+        64
+      ],
+      [
+        "External_Acct_006",
+        57
+      ]
+    ]
+  },
+  "q15": {
+    "mean_recipients": 6.38,
+    "median_recipients": 1.0,
+    "p90_recipients": 14.0,
+    "p99_recipients": 90.0,
+    "max_recipients": 913,
+    "mass_10plus_count": 35632,
+    "mass_20plus_count": 16838,
+    "top_mass_senders": [
+      {
+        "from_email": "Enron_Acct_003",
+        "mass_email_count": 4425,
+        "max_recipients": 31,
+        "avg_recipients": 21.123841807909603
+      },
+      {
+        "from_email": "Enron_Acct_001",
+        "mass_email_count": 882,
+        "max_recipients": 167,
+        "avg_recipients": 36.83219954648526
+      },
+      {
+        "from_email": "Enron_Acct_005",
+        "mass_email_count": 508,
+        "max_recipients": 94,
+        "avg_recipients": 17.179133858267715
+      },
+      {
+        "from_email": "Enron_Acct_007",
+        "mass_email_count": 290,
+        "max_recipients": 33,
+        "avg_recipients": 16.03793103448276
+      },
+      {
+        "from_email": "Enron_Acct_045",
+        "mass_email_count": 249,
+        "max_recipients": 145,
+        "avg_recipients": 51.94377510040161
+      },
+      {
+        "from_email": "Enron_Acct_059",
+        "mass_email_count": 247,
+        "max_recipients": 118,
+        "avg_recipients": 62.2753036437247
+      },
+      {
+        "from_email": "Enron_Acct_068",
+        "mass_email_count": 215,
+        "max_recipients": 193,
+        "avg_recipients": 89.27441860465116
+      },
+      {
+        "from_email": "Enron_Acct_024",
+        "mass_email_count": 185,
+        "max_recipients": 29,
+        "avg_recipients": 14.18918918918919
+      },
+      {
+        "from_email": "Enron_Acct_053",
+        "mass_email_count": 173,
+        "max_recipients": 193,
+        "avg_recipients": 31.982658959537574
+      },
+      {
+        "from_email": "Enron_Acct_065",
+        "mass_email_count": 159,
+        "max_recipients": 92,
+        "avg_recipients": 27.27672955974843
+      }
+    ]
+  },
+  "q16": {
+    "bcc_email_count": 60270,
+    "bcc_usage_pct": 23.59,
+    "avg_bcc_when_used": 4.03,
+    "top_bcc_users": [
+      {
+        "from_email": "Enron_Acct_003",
+        "bcc_emails_sent": 4427,
+        "avg_bcc_recipients": 10.058052857465553
+      },
+      {
+        "from_email": "Enron_Acct_006",
+        "bcc_emails_sent": 1551,
+        "avg_bcc_recipients": 1.7188910380399742
+      },
+      {
+        "from_email": "Enron_Acct_007",
+        "bcc_emails_sent": 938,
+        "avg_bcc_recipients": 2.434968017057569
+      },
+      {
+        "from_email": "Enron_Acct_005",
+        "bcc_emails_sent": 900,
+        "avg_bcc_recipients": 1.8022222222222222
+      },
+      {
+        "from_email": "Enron_Acct_002",
+        "bcc_emails_sent": 861,
+        "avg_bcc_recipients": 2.3089430894308944
+      },
+      {
+        "from_email": "Enron_Acct_004",
+        "bcc_emails_sent": 819,
+        "avg_bcc_recipients": 1.5531135531135531
+      },
+      {
+        "from_email": "Enron_Acct_001",
+        "bcc_emails_sent": 799,
+        "avg_bcc_recipients": 5.643304130162703
+      },
+      {
+        "from_email": "Enron_Acct_010",
+        "bcc_emails_sent": 571,
+        "avg_bcc_recipients": 1.7197898423817863
+      },
+      {
+        "from_email": "Enron_Acct_018",
+        "bcc_emails_sent": 473,
+        "avg_bcc_recipients": 1.708245243128964
+      },
+      {
+        "from_email": "Enron_Acct_062",
+        "bcc_emails_sent": 457,
+        "avg_bcc_recipients": 3.0284463894967177
+      }
+    ]
+  },
+  "q17": {
+    "external_sender_pct": 22.25,
+    "external_recipient_pct": 22.29,
+    "any_external_pct": 35.66,
+    "top_external_domains": [
+      {
+        "domain": "aol.com",
+        "recipient_mentions": 14772
+      },
+      {
+        "domain": "haas.berkeley.edu",
+        "recipient_mentions": 8098
+      },
+      {
+        "domain": "hotmail.com",
+        "recipient_mentions": 6884
+      },
+      {
+        "domain": "yahoo.com",
+        "recipient_mentions": 3895
+      },
+      {
+        "domain": "duke-energy.com",
+        "recipient_mentions": 3833
+      },
+      {
+        "domain": "ect.enron.com",
+        "recipient_mentions": 2874
+      },
+      {
+        "domain": "dynegy.com",
+        "recipient_mentions": 2686
+      },
+      {
+        "domain": "calpine.com",
+        "recipient_mentions": 2637
+      },
+      {
+        "domain": "cpuc.ca.gov",
+        "recipient_mentions": 2635
+      },
+      {
+        "domain": "txu.com",
+        "recipient_mentions": 2413
+      },
+      {
+        "domain": "earthlink.net",
+        "recipient_mentions": 2409
+      },
+      {
+        "domain": "williams.com",
+        "recipient_mentions": 2247
+      },
+      {
+        "domain": "reliantenergy.com",
+        "recipient_mentions": 2071
+      },
+      {
+        "domain": "sce.com",
+        "recipient_mentions": 1917
+      },
+      {
+        "domain": "caiso.com",
+        "recipient_mentions": 1904
+      }
+    ]
+  },
+  "q18": {
+    "re_count": 79095,
+    "re_pct": 30.96,
+    "fw_count": 24406,
+    "fw_pct": 9.55,
+    "regular_pct": 59.49
+  },
+  "q19": {
+    "matched_replies": 30182,
+    "mean_reply_hours": 29.05,
+    "median_reply_hours": 2.03,
+    "p25_reply_hours": 0.37,
+    "p75_reply_hours": 17.92,
+    "p90_reply_hours": 75.56,
+    "top_pairs": [
+      {
+        "p1": "Enron_Acct_051",
+        "p2": "Enron_Acct_005",
+        "reply_count": 246,
+        "mean_hours": 16.0384293134598,
+        "median_hours": 3.925
+      },
+      {
+        "p1": "Enron_Acct_016",
+        "p2": "Enron_Acct_082",
+        "reply_count": 135,
+        "mean_hours": 95.25703703703704,
+        "median_hours": 22.283333333333335
+      },
+      {
+        "p1": "Enron_Acct_054",
+        "p2": "Enron_Acct_002",
+        "reply_count": 135,
+        "mean_hours": 26.671557613168723,
+        "median_hours": 1.5666666666666667
+      },
+      {
+        "p1": "Enron_Acct_083",
+        "p2": "Enron_Acct_016",
+        "reply_count": 116,
+        "mean_hours": 7.495402298850575,
+        "median_hours": 2.091666666666667
+      },
+      {
+        "p1": "Enron_Acct_012",
+        "p2": "Enron_Acct_008",
+        "reply_count": 111,
+        "mean_hours": 30.98862862862863,
+        "median_hours": 1.25
+      },
+      {
+        "p1": "Enron_Acct_002",
+        "p2": "Enron_Acct_056",
+        "reply_count": 111,
+        "mean_hours": 13.790735735735737,
+        "median_hours": 0.15
+      },
+      {
+        "p1": "Enron_Acct_084",
+        "p2": "Enron_Acct_002",
+        "reply_count": 105,
+        "mean_hours": 5.010060846560847,
+        "median_hours": 0.13333333333333333
+      },
+      {
+        "p1": "Enron_Acct_031",
+        "p2": "Enron_Acct_001",
+        "reply_count": 85,
+        "mean_hours": 13.671065359477124,
+        "median_hours": 2.8666666666666667
+      },
+      {
+        "p1": "Enron_Acct_001",
+        "p2": "Enron_Acct_048",
+        "reply_count": 84,
+        "mean_hours": 11.620185185185186,
+        "median_hours": 0.9833333333333333
+      },
+      {
+        "p1": "External_Acct_007",
+        "p2": "Enron_Acct_085",
+        "reply_count": 83,
+        "mean_hours": 6.135853413654618,
+        "median_hours": 0.35055555555555556
+      }
+    ]
+  },
+  "q20": {
+    "top_subject_words": [
+      {
+        "term": "meeting",
+        "count": 8074
+      },
+      {
+        "term": "gas",
+        "count": 5906
+      },
+      {
+        "term": "new",
+        "count": 5874
+      },
+      {
+        "term": "agreement",
+        "count": 5251
+      },
+      {
+        "term": "energy",
+        "count": 5129
+      },
+      {
+        "term": "power",
+        "count": 4999
+      },
+      {
+        "term": "report",
+        "count": 4643
+      },
+      {
+        "term": "update",
+        "count": 4547
+      },
+      {
+        "term": "request",
+        "count": 4521
+      },
+      {
+        "term": "hourahead",
+        "count": 4417
+      },
+      {
+        "term": "hour",
+        "count": 4034
+      },
+      {
+        "term": "start",
+        "count": 3775
+      },
+      {
+        "term": "conference",
+        "count": 3173
+      },
+      {
+        "term": "credit",
+        "count": 2742
+      },
+      {
+        "term": "letter",
+        "count": 2610
+      }
+    ],
+    "top_subject_bigrams": [
+      {
+        "bigram": "hourahead hour",
+        "count": 3565
+      },
+      {
+        "bigram": "start hourahead",
+        "count": 3565
+      },
+      {
+        "bigram": "access request",
+        "count": 1381
+      },
+      {
+        "bigram": "hour codesite",
+        "count": 1359
+      },
+      {
+        "bigram": "ken lay",
+        "count": 1334
+      },
+      {
+        "bigram": "stock sales",
+        "count": 1125
+      },
+      {
+        "bigram": "donate proceeds",
+        "count": 1124
+      },
+      {
+        "bigram": "proceeds stock",
+        "count": 1124
+      },
+      {
+        "bigram": "demand ken",
+        "count": 1124
+      },
+      {
+        "bigram": "lay donate",
+        "count": 1124
+      },
+      {
+        "bigram": "schedule crawler",
+        "count": 897
+      },
+      {
+        "bigram": "natural gas",
+        "count": 881
+      },
+      {
+        "bigram": "hourahead failure",
+        "count": 852
+      },
+      {
+        "bigram": "crawler hourahead",
+        "count": 852
+      },
+      {
+        "bigram": "concur expense",
+        "count": 677
+      }
+    ],
+    "top_body_words": [
+      {
+        "term": "mail",
+        "count": 20383
+      },
+      {
+        "term": "new",
+        "count": 16241
+      },
+      {
+        "term": "energy",
+        "count": 14861
+      },
+      {
+        "term": "gas",
+        "count": 13308
+      },
+      {
+        "term": "information",
+        "count": 12839
+      },
+      {
+        "term": "email",
+        "count": 12076
+      },
+      {
+        "term": "like",
+        "count": 12023
+      },
+      {
+        "term": "attached",
+        "count": 11717
+      },
+      {
+        "term": "power",
+        "count": 11697
+      },
+      {
+        "term": "john",
+        "count": 11494
+      },
+      {
+        "term": "mark",
+        "count": 10878
+      },
+      {
+        "term": "meeting",
+        "count": 10256
+      },
+      {
+        "term": "day",
+        "count": 9965
+      },
+      {
+        "term": "houston",
+        "count": 9588
+      },
+      {
+        "term": "agreement",
+        "count": 9344
+      }
+    ],
+    "top_body_bigrams": [
+      {
+        "bigram": "north america",
+        "count": 3572
+      },
+      {
+        "bigram": "intended recipient",
+        "count": 3069
+      },
+      {
+        "bigram": "sara shackleton",
+        "count": 3026
+      },
+      {
+        "bigram": "phone fax",
+        "count": 2636
+      },
+      {
+        "bigram": "new york",
+        "count": 2601
+      },
+      {
+        "bigram": "vince kaminski",
+        "count": 2471
+      },
+      {
+        "bigram": "kay mann",
+        "count": 2350
+      },
+      {
+        "bigram": "jeff dasovich",
+        "count": 2280
+      },
+      {
+        "bigram": "natural gas",
+        "count": 2217
+      },
+      {
+        "bigram": "tana jones",
+        "count": 2111
+      },
+      {
+        "bigram": "houston texas",
+        "count": 1826
+      },
+      {
+        "bigram": "attached file",
+        "count": 1656
+      },
+      {
+        "bigram": "smith street",
+        "count": 1641
+      },
+      {
+        "bigram": "communications communications",
+        "count": 1571
+      },
+      {
+        "bigram": "street houston",
+        "count": 1549
+      }
+    ]
+  },
+  "q21": {
+    "total_keyword_emails": {
+      "bankruptcy": 4865,
+      "stock": 8171,
+      "sec": 2028,
+      "dynegy": 4148,
+      "lawyer": 4819
+    },
+    "oct_dec_2001": [
+      {
+        "year_month": "2001-09",
+        "bankruptcy": 135,
+        "stock": 226,
+        "sec": 50,
+        "dynegy": 137,
+        "lawyer": 151
+      },
+      {
+        "year_month": "2001-10",
+        "bankruptcy": 185,
+        "stock": 1050,
+        "sec": 366,
+        "dynegy": 322,
+        "lawyer": 406
+      },
+      {
+        "year_month": "2001-11",
+        "bankruptcy": 339,
+        "stock": 1015,
+        "sec": 397,
+        "dynegy": 1028,
+        "lawyer": 377
+      },
+      {
+        "year_month": "2001-12",
+        "bankruptcy": 434,
+        "stock": 258,
+        "sec": 59,
+        "dynegy": 54,
+        "lawyer": 117
+      }
+    ]
+  },
+  "q22": {
+    "sample_size": 39999,
+    "mean_compound": 0.5659,
+    "label_distribution": {
+      "Positive": 32253,
+      "Neutral": 3897,
+      "Negative": 3849
+    },
+    "oct_dec_2001_sentiment": [
+      {
+        "year_month": "2001-09",
+        "sample_count": 1416,
+        "mean_compound": 0.6021459039548023,
+        "pos_pct": 84.03954802259888,
+        "neg_pct": 7.909604519774012
+      },
+      {
+        "year_month": "2001-10",
+        "sample_count": 4411,
+        "mean_compound": 0.5949219451371571,
+        "pos_pct": 82.36227612786216,
+        "neg_pct": 9.95239174790297
+      },
+      {
+        "year_month": "2001-11",
+        "sample_count": 3516,
+        "mean_compound": 0.6039715301478954,
+        "pos_pct": 82.05346985210467,
+        "neg_pct": 9.783845278725826
+      },
+      {
+        "year_month": "2001-12",
+        "sample_count": 1522,
+        "mean_compound": 0.566457950065703,
+        "pos_pct": 80.22339027595268,
+        "neg_pct": 11.432325886990801
+      }
+    ]
+  },
+  "q23": {
+    "overall_mean_chars": 1873.0,
+    "overall_median_chars": 763.0,
+    "replied_median_chars": 862.0,
+    "unreplied_median_chars": 751.0,
+    "replied_mean_chars": 1461.2,
+    "unreplied_mean_chars": 1921.3,
+    "mann_whitney_p": 2.04739141674018e-50,
+    "reply_rate_by_quartile": [
+      {
+        "len_quartile": "Q1 (Shortest)",
+        "count": 63730,
+        "reply_rate_pct": 7.78
+      },
+      {
+        "len_quartile": "Q2",
+        "count": 63730,
+        "reply_rate_pct": 10.76
+      },
+      {
+        "len_quartile": "Q3",
+        "count": 63730,
+        "reply_rate_pct": 11.77
+      },
+      {
+        "len_quartile": "Q4 (Longest)",
+        "count": 63730,
+        "reply_rate_pct": 10.31
+      }
+    ]
+  },
+  "q24": {
+    "sample_size": 35000,
+    "n_clusters": 6,
+    "nmi_with_folder": 0.0255,
+    "ari_with_folder": 0.0206,
+    "clusters": [
+      {
+        "cluster_id": 0,
+        "size": 18446,
+        "top_terms": [
+          "meeting",
+          "attached",
+          "agreement",
+          "mark",
+          "deal",
+          "john",
+          "jeff",
+          "questions",
+          "report",
+          "mike"
+        ],
+        "dominant_folder": "all_documents"
+      },
+      {
+        "cluster_id": 1,
+        "size": 540,
+        "top_terms": [
+          "perlingiere",
+          "debra",
+          "america",
+          "street",
+          "smith",
+          "north",
+          "texas",
+          "fax",
+          "dperlin",
+          "houston"
+        ],
+        "dominant_folder": "all_documents"
+      },
+      {
+        "cluster_id": 2,
+        "size": 10458,
+        "top_terms": [
+          "vince",
+          "new",
+          "email",
+          "like",
+          "mail",
+          "click",
+          "good",
+          "free",
+          "going",
+          "week"
+        ],
+        "dominant_folder": "all_documents"
+      },
+      {
+        "cluster_id": 3,
+        "size": 433,
+        "top_terms": [
+          "hourahead",
+          "hour",
+          "schedules",
+          "start",
+          "final",
+          "variances",
+          "detected",
+          "westdesk",
+          "txt",
+          "parsing"
+        ],
+        "dominant_folder": "deleted_items"
+      },
+      {
+        "cluster_id": 4,
+        "size": 3926,
+        "top_terms": [
+          "gas",
+          "power",
+          "energy",
+          "california",
+          "company",
+          "market",
+          "new",
+          "price",
+          "prices",
+          "natural"
+        ],
+        "dominant_folder": "all_documents"
+      },
+      {
+        "cluster_id": 5,
+        "size": 1197,
+        "top_terms": [
+          "intended",
+          "mail",
+          "recipient",
+          "request",
+          "confidential",
+          "use",
+          "sender",
+          "privileged",
+          "prohibited",
+          "delete"
+        ],
+        "dominant_folder": "all_documents"
+      }
+    ]
+  },
+  "q25": {
+    "total_users": 150,
+    "mean_msgs_per_user": 3449.3,
+    "median_msgs_per_user": 1652.0,
+    "total_inbox_records": 81524,
+    "total_sent_records": 125683,
+    "top10_users": [
+      {
+        "user": "Custodian_001",
+        "total_messages": 28465,
+        "inbox_messages": 783,
+        "sent_messages": 8623,
+        "unique_folders": 54,
+        "custom_folder_count": 44,
+        "inbox_to_sent_ratio": 0.09
+      },
+      {
+        "user": "Custodian_002",
+        "total_messages": 28234,
+        "inbox_messages": 8587,
+        "sent_messages": 5366,
+        "unique_folders": 64,
+        "custom_folder_count": 56,
+        "inbox_to_sent_ratio": 1.6
+      },
+      {
+        "user": "Custodian_003",
+        "total_messages": 25351,
+        "inbox_messages": 356,
+        "sent_messages": 1773,
+        "unique_folders": 193,
+        "custom_folder_count": 180,
+        "inbox_to_sent_ratio": 0.2
+      },
+      {
+        "user": "Custodian_004",
+        "total_messages": 23381,
+        "inbox_messages": 1040,
+        "sent_messages": 8926,
+        "unique_folders": 34,
+        "custom_folder_count": 24,
+        "inbox_to_sent_ratio": 0.12
+      },
+      {
+        "user": "Custodian_005",
+        "total_messages": 19950,
+        "inbox_messages": 6052,
+        "sent_messages": 4123,
+        "unique_folders": 10,
+        "custom_folder_count": 4,
+        "inbox_to_sent_ratio": 1.47
+      },
+      {
+        "user": "Custodian_006",
+        "total_messages": 18687,
+        "inbox_messages": 4393,
+        "sent_messages": 4407,
+        "unique_folders": 111,
+        "custom_folder_count": 105,
+        "inbox_to_sent_ratio": 1.0
+      },
+      {
+        "user": "Custodian_007",
+        "total_messages": 13875,
+        "inbox_messages": 3574,
+        "sent_messages": 2409,
+        "unique_folders": 88,
+        "custom_folder_count": 46,
+        "inbox_to_sent_ratio": 1.48
+      },
+      {
+        "user": "Custodian_008",
+        "total_messages": 13032,
+        "inbox_messages": 92,
+        "sent_messages": 1715,
+        "unique_folders": 40,
+        "custom_folder_count": 28,
+        "inbox_to_sent_ratio": 0.05
+      },
+      {
+        "user": "Custodian_009",
+        "total_messages": 12436,
+        "inbox_messages": 418,
+        "sent_messages": 5128,
+        "unique_folders": 69,
+        "custom_folder_count": 58,
+        "inbox_to_sent_ratio": 0.08
+      },
+      {
+        "user": "Custodian_010",
+        "total_messages": 11830,
+        "inbox_messages": 942,
+        "sent_messages": 2674,
+        "unique_folders": 135,
+        "custom_folder_count": 124,
+        "inbox_to_sent_ratio": 0.35
+      }
+    ]
+  },
+  "q26": {
+    "top10_custom_folder_users": [
+      {
+        "user": "Custodian_003",
+        "custom_folder_count": 180,
+        "unique_folders": 193,
+        "total_messages": 25351
+      },
+      {
+        "user": "Custodian_010",
+        "custom_folder_count": 124,
+        "unique_folders": 135,
+        "total_messages": 11830
+      },
+      {
+        "user": "Custodian_018",
+        "custom_folder_count": 106,
+        "unique_folders": 116,
+        "total_messages": 6071
+      },
+      {
+        "user": "Custodian_006",
+        "custom_folder_count": 105,
+        "unique_folders": 111,
+        "total_messages": 18687
+      },
+      {
+        "user": "Custodian_031",
+        "custom_folder_count": 68,
+        "unique_folders": 79,
+        "total_messages": 4542
+      },
+      {
+        "user": "Custodian_048",
+        "custom_folder_count": 67,
+        "unique_folders": 75,
+        "total_messages": 2973
+      },
+      {
+        "user": "Custodian_050",
+        "custom_folder_count": 66,
+        "unique_folders": 69,
+        "total_messages": 2950
+      },
+      {
+        "user": "Custodian_038",
+        "custom_folder_count": 62,
+        "unique_folders": 69,
+        "total_messages": 3415
+      },
+      {
+        "user": "Custodian_041",
+        "custom_folder_count": 59,
+        "unique_folders": 64,
+        "total_messages": 3331
+      },
+      {
+        "user": "Custodian_009",
+        "custom_folder_count": 58,
+        "unique_folders": 69,
+        "total_messages": 12436
+      }
+    ],
+    "top15_custom_folder_names": [
+      {
+        "folder_name": "archiving",
+        "email_count": 4477
+      },
+      {
+        "folder_name": "_americas",
+        "email_count": 4021
+      },
+      {
+        "folder_name": "personal",
+        "email_count": 2577
+      },
+      {
+        "folder_name": "attachments",
+        "email_count": 2026
+      },
+      {
+        "folder_name": "meetings",
+        "email_count": 1872
+      },
+      {
+        "folder_name": "c",
+        "email_count": 1656
+      },
+      {
+        "folder_name": "schedule_crawler",
+        "email_count": 1398
+      },
+      {
+        "folder_name": "chris_stokley",
+        "email_count": 1252
+      },
+      {
+        "folder_name": "logistics",
+        "email_count": 1192
+      },
+      {
+        "folder_name": "archive",
+        "email_count": 1179
+      },
+      {
+        "folder_name": "tw_commercial_group",
+        "email_count": 1159
+      },
+      {
+        "folder_name": "deal_communication",
+        "email_count": 1089
+      },
+      {
+        "folder_name": "california",
+        "email_count": 1053
+      },
+      {
+        "folder_name": "bill_williams_iii",
+        "email_count": 1022
+      },
+      {
+        "folder_name": "online_trading",
+        "email_count": 745
+      }
+    ]
+  },
+  "q27": {
+    "active_enron_accounts": 1771,
+    "spearman_corr": 0.6361,
+    "spearman_p": 2.0355355061230685e-201,
+    "median_receive_to_send_ratio": 6.94,
+    "mean_receive_to_send_ratio": 10.71,
+    "top10_by_volume": [
+      {
+        "email": "Enron_Acct_001",
+        "sent": 5530,
+        "received": 8784,
+        "receive_to_send_ratio": 1.59
+      },
+      {
+        "email": "Enron_Acct_002",
+        "sent": 4887,
+        "received": 3807,
+        "receive_to_send_ratio": 0.78
+      },
+      {
+        "email": "Enron_Acct_003",
+        "sent": 4495,
+        "received": 13433,
+        "receive_to_send_ratio": 2.99
+      },
+      {
+        "email": "Enron_Acct_004",
+        "sent": 4449,
+        "received": 7636,
+        "receive_to_send_ratio": 1.72
+      },
+      {
+        "email": "Enron_Acct_005",
+        "sent": 4171,
+        "received": 7601,
+        "receive_to_send_ratio": 1.82
+      },
+      {
+        "email": "Enron_Acct_006",
+        "sent": 3975,
+        "received": 6266,
+        "receive_to_send_ratio": 1.58
+      },
+      {
+        "email": "Enron_Acct_007",
+        "sent": 3638,
+        "received": 2644,
+        "receive_to_send_ratio": 0.73
+      },
+      {
+        "email": "Enron_Acct_008",
+        "sent": 2781,
+        "received": 1385,
+        "receive_to_send_ratio": 0.5
+      },
+      {
+        "email": "Enron_Acct_009",
+        "sent": 2447,
+        "received": 1189,
+        "receive_to_send_ratio": 0.49
+      },
+      {
+        "email": "Enron_Acct_010",
+        "sent": 2231,
+        "received": 4647,
+        "receive_to_send_ratio": 2.08
+      }
+    ]
+  }
+}

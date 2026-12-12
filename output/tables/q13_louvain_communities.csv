@@ -1,0 +1,9 @@
+community_id,size,top_members,top_subject_terms
+6,2279,"['Enron_Acct_027', 'Enron_Acct_014', 'Enron_Acct_040', 'Enron_Acct_057', 'Enron_Acct_058']","['meeting', 'trading', 'update', 'natural', 'track', 'deal']"
+22,1820,"['Enron_Acct_059', 'Enron_Acct_060', 'Enron_Acct_061', 'Enron_Acct_062', 'Enron_Acct_041']","['meeting', 'oneok', 'report', 'customer', 'northern', 'storage']"
+5,1184,"['Enron_Acct_005', 'Enron_Acct_004', 'Enron_Acct_063', 'Enron_Acct_011', 'Enron_Acct_064']","['power', 'energy', 'agreement', 'credit', 'legal', 'trading']"
+14,1181,"['Enron_Acct_007', 'Enron_Acct_065', 'Enron_Acct_012', 'Enron_Acct_066', 'Enron_Acct_067']","['game', 'notification', 'price', 'tonight', 'meeting', 'west']"
+8,1087,"['Enron_Acct_001', 'Enron_Acct_068', 'Enron_Acct_045', 'Enron_Acct_026', 'Enron_Acct_031']","['california', 'call', 'mentions', 'meeting', 'conference', 'power']"
+17,1025,"['Enron_Acct_019', 'Enron_Acct_006', 'Enron_Acct_039', 'Enron_Acct_033', 'Enron_Acct_069']","['conference', 'room', 'lynn', 'weekly', 'oncall', 'meeting']"
+11,568,"['Enron_Acct_002', 'Enron_Acct_070', 'Enron_Acct_071', 'Enron_Acct_072', 'Enron_Acct_073']","['ercot', 'meeting', 'power', 'schedule', 'frontera', 'trading']"
+10,537,"['Enron_Acct_074', 'Enron_Acct_075', 'Enron_Acct_076', 'Enron_Acct_077', 'Enron_Acct_078']","['agreement', 'meeting', 'labor', 'report', 'daily', 'action']"

@@ -1,0 +1,9 @@
+metric,value
+Original Total Records,517401.0
+Unique Messages (Canonical Content Hash),255493.0
+Exact Duplicate Records Removed,261908.0
+Percentage Reduction (%),50.62
+Within-User Multi-Folder Duplicates,228228.0
+Cross-User Shared Copies,33680.0
+Unique Messages (Strict Hash incl. Bcc),255493.0
+Strict Hash Reduction (%),50.62
